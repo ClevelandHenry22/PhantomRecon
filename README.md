@@ -1,6 +1,5 @@
 # RedTeam-Basics (Shell-Access lab)
 
-### Cybersecurity Internship Program | Intermediate Task
 
 > *"To defend against an attack, you must first understand how it works."*
 
